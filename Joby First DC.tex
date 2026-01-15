@@ -1,0 +1,405 @@
+\documentclass{beamer}
+\usetheme{UASLP1}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{ragged2e}
+\usepackage{hyperref} 
+\usepackage{graphicx}
+\usepackage{array}
+
+
+
+
+%% Use any fonts you like.
+\usepackage{helvet}
+
+\title{Fast and Scalable Face Search with Age-Invariant and Partial Facial Identification}
+%\subtitle{Presentations in Latex Beamer}
+\author{Joby N. J. }
+\date{ January 14, 2026}
+
+%\institute{\url{njjoby@gmail.com}}
+
+\begin{document}
+\begin{frame}[plain,t]
+\titlepage
+\end{frame}
+
+
+\section{Introduction}
+\begin{frame}
+\frametitle{Introduction}
+%\framesubtitle{Bullet points}
+
+\begin{itemize}
+    \setlength{\itemsep}{0.8em}
+    \setlength{\parsep}{0.5em}
+    \item Face recognition is widely used in surveillance, security \& law enforcement and attendance systems.
+    \item Current systems suffer from high latency when searching large face databases.
+    \item Real-world performance degrades due to age-related facial changes.
+    \item Partial facial visibility caused by masks or occlusion further reduces recognition accuracy.
+\end{itemize}
+
+
+\end{frame}
+
+
+\section{Applications}
+\begin{frame}
+\frametitle{Applications}
+
+\begin{itemize}
+    \setlength{\itemsep}{0.8em}
+    \setlength{\parsep}{0.5em}
+    \item Missing person identification
+    \item Crowd analysis and threat detection
+    \item Criminal identification and suspect tracking
+    \item Automated student attendance systems
+    \item Examination proctoring and identity verification
+\end{itemize}
+\end{frame}
+
+\section{Problem Statement}
+\begin{frame}
+\frametitle{Problem Statement}
+
+Existing face recognition systems struggle with high latency in large databases and reduced accuracy due to aging and partial facial occlusion, limiting their effectiveness in real-world, large-scale applications.
+
+\end{frame}
+
+
+\section{Objectives}
+\begin{frame}
+\frametitle{Objectives}
+
+\begin{itemize}
+	\setlength{\itemsep}{0.8em}
+    \setlength{\parsep}{0.5em}
+    \item Fast and scalable face search for large databases
+    \item Search-friendly facial embeddings
+    \item Age-invariant face matching
+    \item Robust partial face identification
+\end{itemize}
+\end{frame}
+
+\section{Literature Survey}
+
+\begin{frame}
+\frametitle{ Literature Survey }
+
+\begin{table}[ht]
+\tiny
+\centering
+\renewcommand{\arraystretch}{1.3}
+\setlength{\tabcolsep}{6pt}
+
+\begin{tabular}{p{2.2cm} p{3.5cm} p{3.5cm}}
+\hline
+\textbf{Paper Name} & \textbf{Core Idea} & \textbf{Relevance} \\
+\hline
+\textit{Age-Invariant Face Recognition by Multi-Feature Fusion and Decomposition with Self-Attention} 
+& Separating identity-related features from age-related features using multi-feature fusion and self-attention mechanisms. 
+& \begin{itemize}
+    \item Improves age-invariant facial embeddings.
+    \item Produces more stable and search-friendly embeddings for large-scale face search.
+\end{itemize} \\
+\hline
+\textit{Masked Face Recognition Dataset and Application} 
+& Improving masked face recognition by emphasizing visible facial regions through attention mechanisms and training on large-scale masked face datasets. 
+& \begin{itemize}
+    \item Supports partial face identification under occlusion.
+    \item Enables design of robust, occlusion-aware facial embeddings.
+\end{itemize} \\
+\hline
+\textit{The FAISS Library} 
+& FAISS provides a highly optimized library for large-scale vector similarity search by treating embeddings as vectors. 
+& \begin{itemize}
+    \item Enables fast and scalable similarity search using optimized ANN indexing.
+    \item Serves as the backbone for integrating age-invariant and occlusion-robust face embeddings.
+\end{itemize} \\
+\hline
+\end{tabular}
+
+%\caption{Summary of Key Literature and Their Contribution to the Proposed Face Search Framework}
+\label{tab:literature_summary}
+\end{table}
+
+
+
+\end{frame}
+
+
+
+\section{Proposed Course Work }
+
+\begin{frame}
+\frametitle{Proposed Course Work}
+
+\scriptsize
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{3pt}
+
+\begin{tabular}{c l p{3.0cm} l c p{2.2cm} p{2.5cm}}
+\hline
+\textbf{Sl.} & \textbf{Type} & \textbf{Course Title} & \textbf{Code} & \textbf{Sem} & \textbf{Program} & \textbf{Mode / Duration} \\
+\hline
+1 & Mandatory & Research and Publication Ethics & 220TRS001 & odd & Ph.D & Offline / One Sem \\
+2 & Core & \hyperlink{mfml} {Mathematical Foundations of Machine Learning} & noc26-cs02 & odd & MOOC (IISc) & Online / One Sem \\
+3 & Core & \hyperlink{cvip} {Computer Vision and Image Processing -- Fundamentals and Applications}  & noc26-ee31 & odd & MOOC (IITG) & Online / One Sem \\
+4 & Elective & \hyperlink{mcv} {Modern Computer Vision} & noc26-ee74 & odd & MOOC (IITM) & Online / One Sem \\
+5 & Elective & \hyperlink{sct} {Soft Computing Techniques} & noc26-ma35 & odd & MOOC (IIT ISM) & Online / One Sem \\
+6 & Elective & \hyperlink{fdl} {Foundations of Deep Learning: Concepts and Applications} & noc26-cs01 & odd & MOOC (IISc / RVU) & Online / One Sem \\
+7 & Elective & \hyperlink{mls} {Machine Learning for Engineering and Science Applications} & noc26-cs76 & odd & MOOC (IITM) & Online / One Sem \\
+\hline
+\end{tabular}
+
+\end{frame}
+
+
+
+\begin{frame}
+\frametitle{Thank You!}
+\centering
+\includegraphics[width=0.5\textwidth]{images/thank you.png}
+
+\end{frame}
+
+
+
+\section{Annexures}
+\subsection{Course Abstracts}
+%\subsubsection{1. Research and Publication Ethics}
+
+%\subsubsection{2. Mathematical Foundations of Machine Learning}
+\begin{frame}
+\hypertarget{mfml}{}
+\frametitle{Mathematical Foundations of Machine Learning}
+
+\begin{itemize}
+    \item \textbf{Week 1:} Introduction to supervised, unsupervised, and generative learning; empirical risk minimization.
+    \item \textbf{Week 2:} Bayes optimality and density estimation via divergence minimization.
+    \item \textbf{Week 3:} Maximum likelihood and MAP estimation; non-parametric methods (nearest neighbours, Parzen window).
+    \item \textbf{Week 4:} Linear models: linear regression, least squares, Fisher discriminant, logistic regression.
+    \item \textbf{Week 5:} Regularization and generalization: bias–variance trade-off, ridge regression, LASSO, probabilistic interpretation.
+    \item \textbf{Week 6:} Kernel machines and SVMs: maximum margin classifiers, dual formulation, KKT conditions, kernel trick.
+   \end{itemize}
+\end{frame}
+
+
+\begin{frame}
+\frametitle{Mathematical Foundations of Machine Learning}
+
+\begin{itemize}
+     
+    \item \textbf{Week 7:} Perceptron and neural networks; gradient-based optimization and backpropagation.
+    \item \textbf{Week 8:} Convolutional neural networks: convolution, pooling, CNN architectures, transfer learning.
+    \item \textbf{Week 9:} Sequence models: RNNs, backpropagation through time, vanishing/exploding gradients, GRU, LSTM.
+    \item \textbf{Week 10:} Attention mechanisms and transformers: self-attention, encoder–decoder models.
+    \item \textbf{Week 11:} Ensembles and decision trees: bagging, random forests, boosting (AdaBoost, XGBoost).
+    \item \textbf{Week 12:} Unsupervised learning and EM: clustering (k-means, GMM), PCA; overview of generative models (GANs, VAEs, diffusion models).
+\end{itemize}
+\end{frame}
+
+%\subsubsection{3. Computer Vision and Image Processing -- Fundamentals and Applications}
+\begin{frame}
+\hypertarget{cvip}{}
+\frametitle{Computer Vision and Image Processing -- Fundamentals and Applications}
+\begin{itemize}
+    \item \textbf{Week 1:} Introduction to computer vision; goals of image processing; basic concepts of image formation.
+    \item \textbf{Week 2:} Image formation fundamentals: radiometry, geometric transformations, camera models.
+    \item \textbf{Week 3:} Camera calibration; stereo vision; image reconstruction from multiple projections.
+    \item \textbf{Week 4:} Image processing concepts: image transforms.
+    \item \textbf{Week 5:} Image transforms and image enhancement techniques.
+    \item \textbf{Week 6:} Image filtering; colour image processing; image segmentation.
+   
+\end{itemize}
+\end{frame}
+
+\begin{frame}
+
+\frametitle{Computer Vision and Image Processing -- Fundamentals and Applications}
+\begin{itemize}
+
+    \item \textbf{Week 7:} Image descriptors and features: texture, colour features, edges, and boundaries.
+    \item \textbf{Week 8:} Object boundary detection and shape representation.
+    \item \textbf{Week 9:} Feature detection and description: corner detectors, HOG, SIFT, SURF, saliency.
+    \item \textbf{Week 10:} Fundamentals of machine learning: regression, decision theory, clustering, dimensionality reduction, LDA.
+    \item \textbf{Week 11:} Computer vision applications: neural networks, CNNs, autoencoders.
+    \item \textbf{Week 12:} Advanced applications: gesture recognition, motion estimation, object tracking, programming assignments.
+\end{itemize}
+
+
+\end{frame}
+%\subsubsection{4. Modern Computer Vision}
+\begin{frame}
+\hypertarget{mcv}{}
+\frametitle{Modern Computer Vision}
+
+\begin{itemize}
+    \item \textbf{Week 1:} Course introduction; fundamentals of deep learning; artificial neuron.
+    \item \textbf{Week 2:} Multilayer perceptron (MLP); gradient descent; backpropagation.
+    \item \textbf{Week 3:} Optimization and regularization; data preprocessing; convolutional neural networks (CNNs).
+    \item \textbf{Week 4:} CNN properties and architectures; recurrent neural networks (RNNs); encoder–decoder models.
+    \item \textbf{Week 5:} Low-level vision; spatial and frequency-domain filtering; edge detection.
+    \item \textbf{Week 6:} Line detection; feature detectors; Harris corner detector.
+    
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}
+
+\frametitle{Modern Computer Vision}
+
+\begin{itemize}
+    
+    \item \textbf{Week 7:} Blob detection; SIFT; feature descriptors; SURF.
+    \item \textbf{Week 8:} Single-view geometry; 2D geometric transformations; camera intrinsics and extrinsics.
+    \item \textbf{Week 9:} Two-view stereo; epipolar geometry; fundamental matrix computation.
+    \item \textbf{Week 10:} Structure from motion; batch processing; dense 3D reconstruction.
+    \item \textbf{Week 11:} Deep networks for stereo and SfM; mid-level vision; image segmentation.
+    \item \textbf{Week 12:} Deep networks for segmentation; high-level vision; object detection.
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}
+\hypertarget{sct}{}
+\frametitle{Soft Computing Techniques}
+
+\begin{itemize}
+    \item \textbf{Week 1:} Fuzzy sets; membership functions; basic operations.
+    \item \textbf{Week 2:} Fuzzy relations; defuzzification methods.
+    \item \textbf{Week 3:} Fuzzy inference; fuzzy rule-based systems.
+    \item \textbf{Week 4:} Genetic algorithms: working principle, population initialization, binary encoding and decoding.
+    \item \textbf{Week 5:} Genetic operators: selection methods (roulette wheel and others), crossover techniques, mutation.
+    \item \textbf{Week 6:} Limitations and challenges of genetic algorithms.
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}
+
+\frametitle{Soft Computing Techniques}
+
+\begin{itemize}
+ 
+    \item \textbf{Week 7:} Multi-objective genetic algorithms; concepts of non-domination.
+    \item \textbf{Week 8:} Crowding distance operator, ranking methods, and applications.
+    \item \textbf{Week 9:} Rough sets; lower and upper approximations; accuracy measures.
+    \item \textbf{Week 10:} Discernibility matrix and function; reduct and core concepts.
+    \item \textbf{Week 11:} Rule generation and applications of rough set theory.
+    \item \textbf{Week 12:} Hybrid soft computing approaches, including fuzzy–rough systems.
+\end{itemize}
+
+\end{frame}
+
+
+\begin{frame}
+\hypertarget{fdl}{}
+\frametitle{Foundations of Deep Learning: Concepts and Applications}
+
+\begin{itemize}
+    \item \textbf{Week 1:} Overview of machine learning and deep learning; evolution of deep learning; artificial neural networks; perceptron and learning algorithm; limitations; multilayer perceptron; activation and loss functions; hands-on using Google Colab.
+    
+    \item \textbf{Week 2:} Gradient descent and backpropagation; optimization methods (Momentum, Nesterov, SGD, AdaGrad, RMSProp, Adam); regularization techniques , hands-on ANN training and hyperparameter tuning.
+    
+    \item \textbf{Week 3:} Fundamentals of convolutional neural networks; image representation, preprocessing, and augmentation; CNN components and mathematical foundations; hands-on CNN models for classification tasks.
+    
+    \item \textbf{Week 4:} Standard CNN architectures (AlexNet, VGG, GoogLeNet, ResNet); transfer learning; ensemble learning; hands-on implementation of pretrained models.
+    
+      
+   \end{itemize}
+
+\end{frame}
+
+\begin{frame}
+
+\frametitle{Foundations of Deep Learning: Concepts and Applications}
+
+\begin{itemize}
+     \item \textbf{Week 5:} Explainable AI (XAI): motivation and techniques (Occlusion, SHAP, LIME, Grad-CAM, CAM); mathematical foundations; hands-on interpretation of CNN models.
+    
+    \item \textbf{Week 6:} CNN-based segmentation and detection models (UNet, Attention-UNet, YOLO, R-CNN, Faster R-CNN); hands-on object detection and segmentation.
+ 
+  
+    \item \textbf{Week 7:} Sequence-to-sequence learning; recurrent neural networks; RNN variants; vanishing and exploding gradients; backpropagation through time; hands-on implementation.
+    
+    \item \textbf{Week 8:} LSTM and GRU architectures; bidirectional and stacked LSTMs; attention mechanisms in RNNs; comparative analysis; hands-on LSTM-based models.
+    
+    
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}
+
+\frametitle{Foundations of Deep Learning: Concepts and Applications}
+
+\begin{itemize}
+    
+    \item \textbf{Week 9:} Natural language processing fundamentals; classical vs deep learning NLP; text preprocessing; word representations (Word2Vec, GloVe, FastText); hands-on RNN-based NLP tasks.
+    
+    \item \textbf{Week 10:} Unsupervised learning with autoencoders; architectures and variants; training methodologies; hands-on implementation of autoencoders.
+    
+    \item \textbf{Week 11:} Transformer architectures; self-attention; encoder–decoder attention; self-supervised learning; masked language modeling; low-rank adaptation; hands-on session.
+    
+    \item \textbf{Week 12:} Large language models: tokenization, pre-training, fine-tuning, RLHF, PPO, evaluation; generative models including VAEs, GANs, and diffusion models; stable diffusion; hands-on session.
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}
+\hypertarget{mls}{}
+\frametitle{Machine Learning for Engineering and science applications}
+
+\begin{itemize}
+    \item \textbf{Week 1:} Mathematical basics I – introduction to machine learning; linear algebra.
+    \item \textbf{Week 2:} Mathematical basics II – probability theory.
+    \item \textbf{Week 3:} Computational basics – numerical computation, optimization, and ML packages.
+    \item \textbf{Week 4:} Linear and logistic regression – bias–variance trade-off, regularization, gradient descent variants, MLE, MAP, applications.
+    \item \textbf{Week 5:} Neural networks – multilayer perceptron, backpropagation, applications.
+    \item \textbf{Week 6:} Convolutional neural networks I – CNN operations and architectures.
+    
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}
+
+\frametitle{Machine Learning for Engineering and science applications}
+
+\begin{itemize}
+    
+    \item \textbf{Week 7:} Convolutional neural networks II – training, transfer learning, applications.
+    \item \textbf{Week 8:} Recurrent neural networks – RNN, LSTM, GRU, applications.
+    \item \textbf{Week 9:} Classical techniques I – Bayesian regression, decision trees, random forests, SVM, naïve Bayes, applications.
+    \item \textbf{Week 10:} Classical techniques II – k-means, kNN, GMM, expectation maximization, applications.
+    \item \textbf{Week 11:} Advanced techniques I – structured probabilistic models, Monte Carlo methods.
+    \item \textbf{Week 12:} Advanced techniques II – autoencoders, generative adversarial networks.
+\end{itemize}
+
+\end{frame}
+
+
+\subsection{Research Methodology Marklist}
+\begin{frame}
+\frametitle{Research Methodology Marklist}
+
+\centering
+\includegraphics[width=0.5\textwidth]{images/mtech s3 mark list.jpeg}
+
+
+\end{frame}
+
+
+
+
+
+
+
+
+
+
+
+\end{document}
